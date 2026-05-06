@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Work Monitor Firefox",
+  "version": "1.1.0",
+  "description": "Tracks site visits during office hours and sends them to the employee monitor backend.",
+  "permissions": ["storage", "webNavigation"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "work-monitor@employee-tracking.local"
+    }
+  }
+}

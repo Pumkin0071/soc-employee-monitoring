@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Work Monitor",
+  "version": "1.0",
+  "description": "Tracks sites visited during office hours",
+  "permissions": ["tabs", "webNavigation"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}

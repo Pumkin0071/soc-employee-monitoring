@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.db
+_env
+.env
+venv/
+.idea/
+node_modules/
+.next/
+.venv/
+.venv.broken/
+.tmp/
+Microsoft/

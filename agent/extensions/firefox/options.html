@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Work Monitor Firefox Settings</title>
+    <style>
+      body { margin: 0; padding: 20px; background: #0f1117; color: #e2e8f0; font-family: Arial, sans-serif; }
+      form { max-width: 480px; display: grid; gap: 14px; }
+      label { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: #94a3b8; }
+      input { margin-top: 6px; width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid #2d3250; background: #1a1d2e; color: #e2e8f0; }
+      button { padding: 10px 12px; border: 1px solid #6366f1; border-radius: 8px; background: #312e81; color: #e2e8f0; cursor: pointer; }
+      #status { color: #4ade80; }
+    </style>
+  </head>
+  <body>
+    <form id="settings-form">
+      <label>Backend URL<input id="serverUrl" type="text" placeholder="http://localhost:8000" /></label>
+      <label>Employee Username<input id="username" type="text" placeholder="john.doe" /></label>
+      <label>Office Start Hour<input id="officeStart" type="number" min="0" max="23" /></label>
+      <label>Office End Hour<input id="officeEnd" type="number" min="0" max="23" /></label>
+      <button type="submit">Save</button>
+      <div id="status"></div>
+    </form>
+    <script src="options.js"></script>
+  </body>
+  </html>

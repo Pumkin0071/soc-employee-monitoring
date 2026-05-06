@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+python-dotenv
+websockets
+psutil
+pywin32
+requests
+schedule
+websocket-client
